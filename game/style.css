@@ -69,3 +69,31 @@ footer{grid-column:1/4;text-align:center;font-size:13px;color:#d8c090;background
 #arena:after{display:none}
 #energy{width:72px;height:72px}#energy b{font-size:36px}
 .card p{font-size:12.5px}
+
+/* v3 luxury pass: giant actors, formula crisis, bright vault stage */
+#stage{background:linear-gradient(#3a0d2e,#6e1a3a 38%,#2a0d33)}
+#crisis{font-size:26px;font-weight:bold;padding:3px;letter-spacing:.5px;background:linear-gradient(90deg,#c01828,#e84a1a,#c01828);border:3px solid #ffe9a0;border-left:0;border-right:0}
+#arena{background:radial-gradient(560px 300px at 50% 8%,#ffd98acc,transparent 62%),linear-gradient(#8a3a6e,#5e2150 45%,#8a5a20 78%,#3a2410)}
+#arena:before{inset:56px 8px 96px;background:repeating-linear-gradient(90deg,#c0182833 0 34px,transparent 34px 92px),radial-gradient(500px 220px at 50% 70%,#ffb34755,transparent);border:2px solid #ffd98a55}
+.banners{gap:44px}.banners span{padding:10px 14px 16px;font-size:17px;box-shadow:0 6px 12px #0008}
+#wheel{top:74px;width:118px;height:118px;border-width:8px;opacity:.9}
+#fighters{bottom:40px}
+.fighter{width:205px}
+.fighter .sprite{height:196px}.fighter .sprite svg{height:196px;width:170px}
+.fighter.hero .sprite svg{height:188px}
+.intent{font-size:18px;padding:5px 16px;border-width:3px}
+.fname{font-size:20px;font-weight:bold;background:#000a;border-radius:8px;padding:2px 4px}
+.hpbar{height:20px}.hpbar b{font-size:14px;line-height:20px}
+.status{font-size:14px;font-weight:bold;text-shadow:0 1px 3px #000}
+#plan{font-size:19px;font-weight:bold;padding:7px;background:#fff3d6;color:#7a1020;border:3px solid #c9973f}
+#handwrap{padding:6px 12px 10px}
+.card{width:128px;height:196px;border-width:4px;box-shadow:0 10px 18px #000a}
+.card:nth-child(odd){transform:rotate(-2deg)}.card:nth-child(even){transform:rotate(2deg)}
+.card:nth-child(3){transform:translateY(-12px) rotate(-1deg);outline:4px solid #ffcf3a}
+.card h4{font-size:15.5px}.card .art{height:66px}.card p{font-size:13.5px;font-weight:bold}
+#left,#right{font-size:14px;background:linear-gradient(#2e1238f2,#180a28f5)}
+.bigember b{font-size:60px}
+#overlay .panel{background:linear-gradient(#6e2150,#2a0d33);border-width:4px;box-shadow:0 24px 60px #000}
+#overlay h1{font-size:50px;text-shadow:0 3px 0 #7a1020}
+#fighters{bottom:78px}.fighter .sprite{height:178px}.fighter .sprite svg{height:178px}
+#plan{font-size:17px;padding:6px}
