@@ -195,3 +195,27 @@ footer{background:#fff6e0;color:#2a1608;font-weight:bold;border-top:2px solid #2
 #left,#right{overflow:hidden}
 .intent{position:relative;z-index:7}
 #hit1{top:146px}
+/* v8 bedah terakhir B06: CLEAN LEDGER band mint bebas, Mira 2x full-body kiri, grid kecil */
+#actline{display:none}
+#eq{left:258px;right:auto;top:10px;transform:none}
+#eq span{font-size:20px;padding:7px 14px}#eq span b{font-size:32px}#eq .eqexact{font-size:16px}
+#fighters{bottom:48px;padding:0 10px}
+.fighter{width:192px}.fighter .sprite{height:168px}.fighter .sprite svg{height:168px;width:150px}
+.fighter.hero{width:276px;z-index:5}
+.fighter.hero .intent{display:none}
+.fighter.hero .sprite{height:302px}.fighter.hero .sprite svg{height:302px;width:248px;filter:drop-shadow(0 0 22px #ffd98a) drop-shadow(0 16px 12px #000c)}
+.fighter:nth-child(3) .sprite{height:150px}
+.fighter:nth-child(3) .sprite svg{height:138px;width:112px;filter:saturate(.45) opacity(.94)}
+#hit1{top:76px;right:12px;font-size:45px;letter-spacing:.5px;white-space:nowrap;transform:rotate(-2deg);z-index:8;color:#ffe93a;-webkit-text-stroke:2px #7a1020;text-shadow:3px 3px 0 #7a1020,-2px -2px 0 #7a1020,2px -2px 0 #7a1020,-2px 2px 0 #7a1020,0 5px 0 #5a0a18}
+#hit1 b{font-size:62px;color:#ff6a1a;-webkit-text-stroke:2px #7a1020;text-shadow:3px 3px 0 #7a1020,-2px -2px 0 #7a1020,2px -2px 0 #7a1020,-2px 2px 0 #7a1020}
+#hit2{left:172px;top:282px;font-size:36px;z-index:8}
+#left{font-size:14px}#left .keys{display:none}#left .row{padding:2px 0}
+/* v8b fit: eq+headline inside arena, no overflow */
+#eq{left:248px;top:8px;gap:6px}
+#eq span{font-size:17px;padding:6px 11px}#eq span b{font-size:26px}#eq .eqexact{font-size:14px}#eq i{font-size:20px}
+#hit1{top:62px;right:16px;font-size:38px}
+#hit1 b{font-size:52px}
+#hit2{left:188px;top:258px;font-size:34px}
+#left .row b{white-space:nowrap;font-size:13px}
+
+#hit2{left:164px;top:248px}
