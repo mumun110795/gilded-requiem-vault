@@ -124,3 +124,34 @@ footer{grid-column:1/4;text-align:center;font-size:13px;color:#d8c090;background
 .banners{opacity:.55;margin-top:64px}
 #hit1{top:212px;right:2px;font-size:24px}#hit1 b{font-size:52px}
 #hit2{top:222px;left:2px;font-size:26px}
+
+/* v5 bidik B06: cream clean panels, giant boxed equation, giant hits */
+#stage{background:#f7ead2;color:#2a1608}
+#topbar{background:#fff6e0;border-bottom:3px solid #2a1608}
+.brand{color:#7a1020}.brand span{color:#e86a1a}
+.pill{background:#fff;border:2px solid #2a1608;color:#2a1608;font-weight:bold}
+.relics{color:#b8860b}
+#left,#right{background:linear-gradient(#fffaf0,#f7ead2);color:#2a1608}
+#left{border-right:3px solid #2a1608}#right{border-left:3px solid #2a1608}
+h3{color:#c01828}
+.row{border-bottom:1px dotted #2a160855;font-weight:bold}
+.relicgrid{background:#fff;border:2px solid #c9973f;color:#b8860b}
+.pot{background:#e6f4ea;border:2px solid #2e7d4f;color:#14551f;font-weight:bold}
+.keys{color:#6a4a2a;font-weight:bold}
+#arena{background:radial-gradient(620px 320px at 50% 0%,#ffffff,transparent 60%),linear-gradient(#ffe9b0,#f5c98a 45%,#d98a5a 80%,#a35c3a)}
+#actline{background:#fff;border:2px solid #2a1608;color:#2a1608;font-weight:bold}
+#eq span{font-size:20px;padding:8px 16px;border-width:4px}
+#eq span b{font-size:32px}
+#eq .eqexact{font-size:17px}
+#hit1{font-size:34px;top:196px}#hit1 b{font-size:76px}
+#hit2{font-size:38px;top:206px}
+#plan{font-size:16.5px;border:3px solid #2a1608}
+.fname{background:#fff;color:#2a1608;border:2px solid #2a1608}
+.status{color:#7a1020;text-shadow:none;background:#fff9;border-radius:6px}
+#handwrap{background:linear-gradient(#fff6e0,#f0dcae);border-top:3px solid #2a1608}
+#drawpile,#discard{background:#fff;border-color:#2a1608;color:#2a1608}
+footer{background:#fff6e0;color:#2a1608;font-weight:bold;border-top:2px solid #2a1608}
+.bigember{color:#e86a1a}
+#overlay{background:#f7ead2e6}
+#overlay .panel{background:#fffaf0;color:#2a1608}
+#overlay h1{color:#c01828;text-shadow:none}
