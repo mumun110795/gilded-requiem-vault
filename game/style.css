@@ -164,3 +164,34 @@ footer{background:#fff6e0;color:#2a1608;font-weight:bold;border-top:2px solid #2
 #hit1 b{font-size:96px}
 .fighter.hero .sprite{height:232px}.fighter.hero .sprite svg{height:232px}
 #hit1{top:196px;font-size:40px}
+/* v7 bedah B06: clean bright, no banners/wheel, giant actors, big readable cards */
+.banners,#wheel{display:none}
+#stage{grid-template-columns:158px 1fr 178px;grid-template-rows:44px 38px 1fr 222px 26px}
+#arena{background:linear-gradient(#bfe3d8 0 58%,#f7ead2 58%)}
+#arena:before{inset:64px 10px 84px;background:repeating-linear-gradient(90deg,#ffffffcc 0 34px,transparent 34px 150px);border:0}
+#eq{top:34px}#eq span{font-size:22px;padding:9px 18px}#eq span b{font-size:36px}#eq .eqexact{font-size:18px}
+#actline{margin-top:6px;font-size:15px}
+#fighters{bottom:58px;justify-content:space-between;padding:0 14px}
+.fighter{width:196px}.fighter .sprite{height:216px}.fighter .sprite svg{height:216px;width:196px}
+.fighter.hero{width:232px}.fighter.hero .sprite{height:248px}.fighter.hero .sprite svg{height:248px;width:214px}
+.intent{font-size:17px;padding:5px 13px}
+#hit1{top:150px;right:4px;font-size:42px}#hit1 b{font-size:92px}
+#hit2{top:190px;left:2px;font-size:40px}
+#plan{font-size:17px;padding:7px}
+.card{width:138px;height:206px}.card h4{font-size:16px}.card .art{height:72px;font-size:40px}.card p{font-size:14.5px}
+#left,#right{font-size:13px;padding:9px}
+#crisis{font-size:24px}
+.card{height:198px}.card .art{height:64px}
+#hit1{top:128px;font-size:38px}#hit1 b{font-size:80px}
+.fighter .sprite{height:204px}.fighter .sprite svg{height:204px}
+.fighter.hero .sprite{height:234px}.fighter.hero .sprite svg{height:234px}
+#stage{grid-template-rows:44px 38px 1fr 246px 26px}
+.card{height:204px}
+#hit2{top:168px}#hit1{top:118px}
+.fighter .sprite{height:188px}.fighter .sprite svg{height:188px}
+.fighter.hero .sprite{height:216px}.fighter.hero .sprite svg{height:216px}
+#fighters{bottom:52px}
+#topbar{grid-row:1}#crisis{grid-row:2}#left{grid-row:3;grid-column:1}#arena{grid-row:3;grid-column:2}#right{grid-row:3;grid-column:3}#handwrap{grid-row:4}footer{grid-row:5}
+#left,#right{overflow:hidden}
+.intent{position:relative;z-index:7}
+#hit1{top:146px}
