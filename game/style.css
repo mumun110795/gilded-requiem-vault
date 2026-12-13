@@ -250,3 +250,25 @@ footer{background:#fff6e0;color:#2a1608;font-weight:bold;border-top:2px solid #2
 #eq{left:270px}
 .fighter:nth-child(3) .intent,.fighter:nth-child(4) .intent{transform:translateY(52px);z-index:9}
 .fighter:nth-child(4) .intent{transform:translateY(118px)}
+/* v10 bedah B06 Aura seq14473: -22 bebas Poison/LETHAL, popup raksasa, label/HP musuh besar */
+#hit1{top:50px;right:18px;font-size:56px;line-height:.92;text-align:left;z-index:10}
+#hit1 b{display:block;font-size:104px;line-height:.92;margin-left:6px;color:#ff5a00;-webkit-text-stroke:3px #7a1020}
+.fighter:nth-child(4) .intent{transform:translateY(150px);z-index:9}
+.fighter:nth-child(3) .intent{transform:translateY(64px);z-index:9}
+.fighter .fname{font-size:23px;padding:4px 6px;border-width:3px}
+.hpbar{height:26px}.hpbar b{font-size:18px;line-height:26px}
+.status{font-size:17px;padding:2px 6px}
+.fighter:nth-child(2) .sprite{height:196px}.fighter:nth-child(2) .sprite svg{height:196px;width:176px}
+.fighter:nth-child(3) .sprite{height:238px}.fighter:nth-child(3) .sprite svg{height:220px;width:182px}
+.fighter:nth-child(4) .sprite{height:262px}.fighter:nth-child(4) .sprite svg{height:262px;width:238px}
+.fighter:nth-child(2) .intent,.fighter:nth-child(3) .intent,.fighter:nth-child(4) .intent{font-size:21px;padding:7px 18px}
+.card p b{font-size:24px}
+/* v10b fit */
+#hit1 b{display:inline-block;background:linear-gradient(#fff7c8,#ffd94a);border:5px solid #7a1020;border-radius:20px;padding:0 20px 4px;box-shadow:0 8px 0 #7a1020aa;transform:rotate(-2deg)}
+.fighter .fname{font-size:20px;white-space:nowrap}
+.hpbar{height:24px}.hpbar b{font-size:17px;line-height:24px}
+.card p b{font-size:20px}
+.fighter:nth-child(2) .intent{transform:translateY(30px);position:relative;z-index:9}
+.fighter:nth-child(3) .intent{transform:translateY(196px)}
+#hit1 b{display:block;width:max-content}
+#hit1 b{font-size:96px;margin-left:-52px}
