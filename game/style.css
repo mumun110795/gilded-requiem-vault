@@ -97,3 +97,30 @@ footer{grid-column:1/4;text-align:center;font-size:13px;color:#d8c090;background
 #overlay h1{font-size:50px;text-shadow:0 3px 0 #7a1020}
 #fighters{bottom:78px}.fighter .sprite{height:178px}.fighter .sprite svg{height:178px}
 #plan{font-size:17px;padding:6px}
+
+/* v4 bidik B05/B06: bright stage, giant actors, boxed equation, big hit numbers */
+#arena{background:radial-gradient(620px 320px at 50% 0%,#fff3d6,transparent 60%),linear-gradient(#f0c98a,#d98a5a 42%,#8a4a6e 75%,#4a2410)}
+#arena:before{background:repeating-linear-gradient(90deg,#fff8 0 26px,transparent 26px 96px),radial-gradient(520px 200px at 50% 78%,#fff6,transparent);border-color:#fff9}
+#left,#right{background:linear-gradient(#3a1a4a,#241038)}
+#eq{position:absolute;left:50%;top:44px;transform:translateX(-50%);display:flex;gap:8px;align-items:center;z-index:4;font-weight:bold}
+#eq span{background:#fff;border:3px solid #2a1608;border-radius:12px;padding:6px 14px;font-size:21px;color:#2a1608;box-shadow:0 5px 0 #0006}
+#eq span b{font-size:28px;color:#c01828}
+#eq i{font-size:28px;color:#fff;text-shadow:0 2px 3px #000}
+#eq .eqhit{background:#ffe9a0}#eq .eqexact{background:#ffb347;font-size:18px}
+#hit1{position:absolute;right:6px;top:150px;z-index:4;text-align:center;font-size:30px;font-weight:bold;color:#ffe93a;text-shadow:3px 3px 0 #c01828,-1px -1px 0 #7a1020;transform:rotate(-4deg);line-height:1}
+#hit1 b{font-size:64px;color:#ff6a1a;text-shadow:4px 4px 0 #7a1020}
+#hit2{position:absolute;left:8px;top:170px;z-index:4;font-size:34px;font-weight:bold;color:#7fd0ff;text-shadow:3px 3px 0 #14457a;transform:rotate(-3deg)}
+.banners{margin-top:52px}
+#wheel{top:118px;width:96px;height:96px}
+.fighter .sprite{height:200px}.fighter .sprite svg{height:200px;width:190px}
+.fighter.hero .sprite svg{height:196px}
+#fighters{bottom:72px}
+.intent{font-size:19px}
+#plan{background:#fff;color:#2a1608}
+.card{box-shadow:0 14px 24px #000c}
+#eq{flex-wrap:nowrap;white-space:nowrap;top:38px}
+#eq span{font-size:17px;padding:5px 10px}#eq span b{font-size:22px}
+#eq .eqexact{font-size:15px}
+.banners{opacity:.55;margin-top:64px}
+#hit1{top:212px;right:2px;font-size:24px}#hit1 b{font-size:52px}
+#hit2{top:222px;left:2px;font-size:26px}
