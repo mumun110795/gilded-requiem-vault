@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>GILDED REQUIEM — 144 Cards · 12 Floors · Bank or Burn</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<div id="stage">
+ <header id="topbar">
+  <div class="brand">GILDED <span>REQUIEM</span></div>
+  <div class="pill hp">♥ <b id="php">54/86</b><i class="bar"><em style="width:63%"></em></i></div>
+  <div class="pill">◉ <b>237g</b></div><div class="pill flame">🔥 Ember <b id="ember">47</b> unbanked</div>
+  <div class="relics" title="Relics">♜ ♞ ♝ ♟ ⚜ ✦ ◆</div>
+  <div class="pill">Act III — Mother Ledger's Deep</div><div class="pill">Asc 2</div>
+  <div class="pill deck">▦ Deck <b>31</b></div>
+ </header>
+ <div id="crisis">⚠ INCOMING <b>34</b> · YOUR BLOCK <b>11</b> · LETHAL IN 2 TURNS — BANK 47 EMBER OR BURN DEEPER FOR ×1.47 LOOT</div>
+ <aside id="left">
+  <h3>LEDGER PROGRESS</h3>
+  <div class="row"><span>CARDS SEEN</span><b>108 of 144</b></div><div class="row"><span>RELICS HELD</span><b>9 of 132</b></div>
+  <div class="row"><span>FOES MET</span><b>29 of 36</b></div><div class="row"><span>GOALS</span><b>19 of 48</b></div>
+  <div class="row"><span>DECK</span><b>22 of 30</b></div><div class="row"><span>EMBER BANKED</span><b>186 of 300</b></div>
+  <h3>RELICS</h3><div class="relicgrid">♜♞♝♟⚜✦◆♣♥♠</div>
+  <h3>POTIONS (3/4)</h3><div class="pot">🧪 Greater Ember Tonic</div><div class="pot">🧪 Grand Venom Vial</div><div class="pot">🧪 Spark Draught</div>
+  <div class="keys">Keys: 1–9 card · E end turn · M map</div>
+ </aside>
+ <main id="arena">
+  <div id="actline">Act III — Mother Ledger's Deep · ELITE · Turn <span id="turn">4</span> · Floor 9/12</div>
+  <div class="banners"><span class="b-ember">🔥 EMBER</span><span class="b-gilt">🌿 GILT</span><span class="b-thorn">🍃 THORN</span><span class="b-glass">◆ GLASS</span></div>
+  <div id="wheel">✦<i></i></div>
+  <section id="fighters"></section>
+  <div id="plan">PLAN: Ember Cascade 11×2 = 22 → Vault Serpent 50→28 · Block 11 vs 34 incoming = take 23 · Bank after this fight, or push?</div>
+ </main>
+ <aside id="right">
+  <h3>UNBANKED EMBER</h3><div class="bigember">🔥 <b id="ember2">47</b></div>
+  <p>loot multiplier ×1.47 · a hit spills half</p>
+  <button class="bank" onclick="bank()">🏦 BANK NOW<small>convert to +94g and heal 11 — safe forever</small></button>
+  <button class="push" onclick="pushDeeper()">🔥 PUSH DEEPER<small>keep 47 loot, foes +12% stronger (streak 2)</small></button>
+  <h3>PILES</h3><p id="piles">Draw 14 · Discard 0 · Exhaust 0<br>Turn 4 · Block 11 · Str 3 · Dex 4 · Thorns 2</p>
+  <h3>RUN LOG</h3><ul id="log"><li>Beat the Gilt Hydra.</li><li>Pushed deeper — streak 2.</li><li>Played Ember Cascade (+6 Ember).</li><li>Madam Compound hexes you.</li></ul>
+ </aside>
+ <section id="handwrap">
+  <div id="energy"><b id="en">3</b><span>ENERGY</span></div>
+  <div id="drawpile">▦<b>25</b><span>DRAW PILE</span></div>
+  <div id="hand"></div>
+  <div id="discard">✕<b id="disc">0</b><span>DISCARD</span></div>
+  <button id="endturn" onclick="endTurn()">END<br>TURN ⏎</button>
+ </section>
+ <footer>144 cards (36×4 suits) · 132 relics · 36 potions · 36 events · 30 named foes + 3 elites + 3 bosses · 48 achievements · 3 acts · 6 ascensions · seed "requiem-7"</footer>
+ <div id="overlay"></div>
+</div>
+<script src="js/cards.js"></script><script src="js/combat.js"></script><script src="js/scenes.js"></script>
+</body></html>
