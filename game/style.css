@@ -219,3 +219,34 @@ footer{background:#fff6e0;color:#2a1608;font-weight:bold;border-top:2px solid #2
 #left .row b{white-space:nowrap;font-size:13px}
 
 #hit2{left:164px;top:248px}
+
+/* v9 bedah B06: CLEAN LEDGER 1.5x, Serpent+Madam 1.5x, hand damage giant, panel pangkas */
+#stage{grid-template-columns:132px 1fr 150px}
+#left,#right{font-size:12px;padding:8px}
+#left h3,#right h3{font-size:11.5px}
+#right ul{display:none}
+#left .pot:nth-of-type(3){display:none}
+.bigember{font-size:34px}.bigember b{font-size:48px}
+#right button{font-size:15px;padding:7px}
+#eq{left:286px;top:6px}
+#hit1{top:52px;right:6px;font-size:57px;letter-spacing:0}
+#hit1 b{font-size:78px}
+.fighter:nth-child(3){width:208px}
+.fighter:nth-child(3) .sprite{height:225px}
+.fighter:nth-child(3) .sprite svg{height:207px;width:168px;filter:none}
+.fighter:nth-child(4){width:216px}
+.fighter:nth-child(4) .sprite{height:252px}
+.fighter:nth-child(4) .sprite svg{height:252px;width:225px;filter:drop-shadow(0 0 14px #7fe8a8) drop-shadow(0 14px 10px #000c)}
+.fighter:nth-child(3) .intent,.fighter:nth-child(4) .intent{font-size:19px;padding:6px 16px}
+.card p{font-size:16px;line-height:1.25}
+.card p b{font-size:23px;color:#c01828}
+#hit2{left:150px;top:238px;font-size:40px}
+/* v9b fit */
+#hit1{top:54px;right:14px;font-size:52px;line-height:.95;text-align:right}
+#hit1 b{display:block;font-size:72px}
+.card .art{height:54px}.card h4{min-height:34px}
+.card p{font-size:15px}.card p b{font-size:20px}
+#left .pot+.pot+.pot{display:none}
+#eq{left:270px}
+.fighter:nth-child(3) .intent,.fighter:nth-child(4) .intent{transform:translateY(52px);z-index:9}
+.fighter:nth-child(4) .intent{transform:translateY(118px)}
